@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ZUQORA - Discover products and shop online.">
+  <title>ZUQORA | Shop Beyond Boundaries</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #172033;
+      background: #f7f8fc;
+    }
+
+    header {
+      background: white;
+      padding: 18px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 12px #0000000d;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: 900;
+      color: #3925a8;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 85px 7%;
+      background: linear-gradient(120deg,#21135d,#5540c5);
+      color: white;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px,7vw,65px);
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 28px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #fff;
+      color: #3925a8;
+      padding: 15px 30px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 55px 7%;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 30px;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+      gap: 16px;
+    }
+
+    .category {
+      background: white;
+      padding: 30px 12px;
+      text-align: center;
+      border-radius: 12px;
+      box-shadow: 0 3px 15px #0000000b;
+      font-weight: bold;
+    }
+
+    .category span {
+      display: block;
+      font-size: 35px;
+      margin-bottom: 12px;
+    }
+
+    .welcome {
+      text-align: center;
+      background: white;
+      line-height: 1.8;
+    }
+
+    footer {
+      background: #17133c;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+      line-height: 2;
+    }
+
+    @media(max-width:600px) {
+      header {
+        padding: 16px 4%;
+      }
+
+      nav a {
+        margin-left: 9px;
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 65px 5%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">ZUQORA.</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <h1>Shop Beyond Boundaries.</h1>
+      <p>
+        Discover amazing products, explore new possibilities<br>
+        and experience a new world of online shopping.
+      </p>
+      <a href="#categories" class="btn">Explore Collections</a>
+    </section>
+
+    <section id="categories">
+      <h2>Explore Our Categories</h2>
+
+      <div class="categories">
+        <div class="category"><span>👕</span>Fashion</div>
+        <div class="category"><span>📱</span>Electronics</div>
+        <div class="category"><span>⌚</span>Accessories</div>
+        <div class="category"><span>🏠</span>Home & Living</div>
+        <div class="category"><span>👟</span>Shoes</div>
+        <div class="category"><span>🎒</span>Bags</div>
+      </div>
+    </section>
+
+    <section class="welcome" id="about">
+      <h2>Welcome to ZUQORA</h2>
+      <p>
+        ZUQORA is building a global shopping destination
+        designed to connect buyers and sellers worldwide.
+        Our vision is to make discovering and shopping for
+        products simple, enjoyable and accessible.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <h2>ZUQORA</h2>
+    <p>Shop the world. One destination.</p>
+    <p>© 2026 ZUQORA. All rights reserved.</p>
+  </footer>
+
+</body>
+      </html>
+      
